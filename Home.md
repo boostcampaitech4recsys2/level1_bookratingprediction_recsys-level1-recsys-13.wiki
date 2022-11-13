@@ -6,6 +6,6 @@
 
 [Train](https://github.com/boostcampaitech4recsys2/level1_bookratingprediction_recsys-level1-recsys-13/wiki/Train)
 
-[Validation]
+[Validation](https://github.com/boostcampaitech4recsys2/level1_bookratingprediction_recsys-level1-recsys-13/wiki/Validation)
 
 [Experiment Tracking]
